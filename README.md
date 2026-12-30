@@ -56,6 +56,7 @@ These let you produce TLS/HTTP fingerprints that match a real browser, from insi
 - **[bogdanfinn/tls-client](https://github.com/bogdanfinn/tls-client)** — Go HTTP client built on utls + their own h2 implementation; profiles for Chrome, Firefox, Safari, OkHttp, etc.
 - **[httpx (Python)](https://www.python-httpx.org/)** — modern Python HTTP client; not impersonation per se, but supports HTTP/2 and is friendlier than `requests` for fingerprint-control work.
 - **[tls-client (Python wrapper)](https://github.com/FlorianREGAZ/Python-Tls-Client)** — Python bindings around bogdanfinn/tls-client.
+- **[mimicry](https://github.com/roachadam/mimicry)** — Go HTTP client with Python and Node SDKs that reproduces Chrome, Firefox and Safari TLS, HTTP/2, HTTP/3 and header order.
 - **[curl_cffi](https://github.com/yifeikong/curl_cffi)** — Python `requests`-compatible API wrapping curl-impersonate. Easiest migration path if your codebase is `requests`-based.
 - **[rusttls + ja4-spoof patches](https://github.com/rustls/rustls)** — community-maintained Rust TLS library; not impersonation-first, but easier than OpenSSL to control field ordering.
 - **[chromedp](https://github.com/chromedp/chromedp)** — Go driver for headless Chrome; produces real Chrome fingerprints by definition.
